@@ -1,0 +1,7 @@
+backend/secrets.php
+.env
+.venv/
+.vscode/
+public/uploads/candidates/*
+public/uploads/posts/*
+!public/uploads/**/.gitkeep
